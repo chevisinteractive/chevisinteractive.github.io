@@ -3,13 +3,13 @@
 An AI assistant for the Chevis Interactive website: it answers visitor
 questions about services and prices from a fixed knowledge file, and captures
 inquiries for the studio inbox. This is the product the site sells as the
-$299 AI Setup, running on the studio's own site first.
+$149 AI Setup, running on the studio's own site first.
 
 ## The three pieces
 
 1. **The brain** (`brain.md`): the assistant's complete knowledge and rules,
    written from the live site's own copy. Services, real prices ($300
-   website build, $199/mo Care Plan, $299 AI Setup, free with a build), what
+   website build, $99/mo Care Plan, $149 AI Setup, free with a build), what
    a build includes, the process, and the non-negotiable rules: answer only
    from the brain, never invent facts, never give out a phone number,
    identify as an AI, offer the lead form when a question is outside the

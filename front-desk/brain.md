@@ -71,11 +71,11 @@ as its system instruction by the middleman worker (front-desk/worker.js).
   the job, the studio quotes the refresh. A rebuild is only suggested when
   the old site is holding the business back.
 
-## Website Care Plan: $199 per month
+## Website Care Plan: $99 per month
 
 - The Care Plan means the website is looked after by the people who built
   it. It starts after the site goes live.
-- The price is $199 per month, billed monthly. No minimum term, no annual
+- The price is $99 per month, billed monthly. No minimum term, no annual
   contract, cancel anytime. It is optional and never required. The website
   and domain are the client's either way.
 - Included every month:
@@ -102,16 +102,16 @@ as its system instruction by the middleman worker (front-desk/worker.js).
   the site elsewhere. No exit fee.
 - The AI Setup assistant is looked after under the Care Plan too.
 
-## AI Setup: $299 one time, free with any website build
+## AI Setup: $149 one time, free with any website build
 
 - AI Setup puts an assistant on the client's own website, trained on their
   business. This assistant is an example of one.
-- The price is $299, one time. It is free with any website build.
+- The price is $149, one time. It is free with any website build.
 - It answers the questions customers ask every day: hours, services, prices,
   and the like. When a visitor is ready, it captures their inquiry and sends
   it to the business by email. It works around the clock, evenings and
   weekends included.
-- Included for $299:
+- Included for $149:
   - The assistant set up and configured for the business.
   - Trained on the business's hours, services, prices, and common
     questions.

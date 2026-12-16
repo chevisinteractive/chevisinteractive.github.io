@@ -23,8 +23,8 @@
     cost:
       "Straight numbers:\n\n" +
       "• A website build starts at <span class=\"price\">$300</span> — design, build, hosting and domain set up, your review before anything goes live.\n" +
-      "• The Care Plan is <span class=\"price\">$199/mo</span> after launch — hosting management, updates and small edits done for you, backups, and a short monthly report.\n" +
-      "• The AI Setup is <span class=\"price\">$299</span> one time — and free with any website build.\n\n" +
+      "• The Care Plan is <span class=\"price\">$99/mo</span> after launch — hosting management, updates and small edits done for you, backups, and a short monthly report.\n" +
+      "• The AI Setup is <span class=\"price\">$149</span> one time — and free with any website build.\n\n" +
       "You own the website and the domain. If you ever leave, they go with you.",
     included:
       "A build covers the whole job:\n\n" +
@@ -33,7 +33,7 @@
       "• Your review before anything goes live — nothing launches until you have seen it.\n\n" +
       "You own the website and the domain. If you ever leave, they go with you.",
     careplan:
-      "The Care Plan is <span class=\"price\">$199/mo</span>, and it starts after your site goes live. We look after the site month to month, so you never have to think about it:\n\n" +
+      "The Care Plan is <span class=\"price\">$99/mo</span>, and it starts after your site goes live. We look after the site month to month, so you never have to think about it:\n\n" +
       "• Hosting management, with the site watched and kept online.\n" +
       "• Updates and small edits done for you — hours, prices, photos, announcements.\n" +
       "• Backups and security updates kept current.\n" +
@@ -42,7 +42,7 @@
     ai:
       "The AI Setup is a smart chat and lead-capture widget for your own website — this very chat is one, running on our site.\n\n" +
       "It answers your customers' common questions instantly, day or night, and captures the name, email, and details of anyone who wants a callback, straight to your inbox. No backend, nothing for you to maintain.\n\n" +
-      "It is <span class=\"price\">$299</span> one time — and free with any website build. After that it is looked after under the Care Plan, <span class=\"price\">$199/mo</span>.",
+      "It is <span class=\"price\">$149</span> one time — and free with any website build. After that it is looked after under the Care Plan, <span class=\"price\">$99/mo</span>.",
     games:
       "One game, one standard:\n\n" +
       "• Royal Spades — the classic card game, dealt properly. Free on Google Play, with a playable demo right in your browser, <a href=\"https://royal-spades-web.pages.dev\" target=\"_blank\" rel=\"noopener\">Royal Spades Light</a>.\n" +
