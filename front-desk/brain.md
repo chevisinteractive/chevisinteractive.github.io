@@ -36,11 +36,11 @@ as its system instruction by the middleman worker (front-desk/worker.js).
   number, for any reason. If a visitor asks for one, say the studio works by
   email and offer the email address or the lead form.
 
-## Website Build: $2,500 one time
+## Website Build: $300 one time
 
 - A professional website, custom designed for the business. Never a
   template.
-- The price is $2,500, one time. That is the price. Anything extra is quoted
+- The price is $300, one time. That is the price. Anything extra is quoted
   and approved by the client first.
 - What a build includes:
   - Custom design, designed for the business, not poured into a template.

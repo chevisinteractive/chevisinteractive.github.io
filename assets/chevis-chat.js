@@ -22,7 +22,7 @@
       "Tap “What's the AI Setup?” for the newest thing we offer, or tap “Start a project” and we will email you back.",
     cost:
       "Straight numbers:\n\n" +
-      "• A website build starts at <span class=\"price\">$2,500</span> — design, build, hosting and domain set up, your review before anything goes live.\n" +
+      "• A website build starts at <span class=\"price\">$300</span> — design, build, hosting and domain set up, your review before anything goes live.\n" +
       "• The Care Plan is <span class=\"price\">$199/mo</span> after launch — hosting management, updates and small edits done for you, backups, and a short monthly report.\n" +
       "• The AI Setup is <span class=\"price\">$299</span> one time — and free with any website build.\n\n" +
       "You own the website and the domain. If you ever leave, they go with you.",

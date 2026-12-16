@@ -8,7 +8,7 @@ $299 AI Setup, running on the studio's own site first.
 ## The three pieces
 
 1. **The brain** (`brain.md`): the assistant's complete knowledge and rules,
-   written from the live site's own copy. Services, real prices ($2,500
+   written from the live site's own copy. Services, real prices ($300
    website build, $199/mo Care Plan, $299 AI Setup, free with a build), what
    a build includes, the process, and the non-negotiable rules: answer only
    from the brain, never invent facts, never give out a phone number,
