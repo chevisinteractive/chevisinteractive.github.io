@@ -59,11 +59,11 @@
   <div class="wrap reveal">
     <div class="frames showcase">
       <div>
-        <div class="frame-desktop" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div><iframe src="https://prospect-previews-4vz.pages.dev/skinner-heating-air" title="Skinner Heating and Air concept preview, desktop view" loading="lazy" tabindex="-1"></iframe></div>
+        <div class="frame-desktop" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div><iframe src="https://prospect-previews-4vz.pages.dev/skinner-heating-air" sandbox="allow-scripts" title="Skinner Heating and Air concept preview, desktop view" loading="lazy" tabindex="-1"></iframe></div>
         <p class="frame-cap">A concept preview for a real Norman business, live in the browser</p>
       </div>
       <div>
-        <div class="frame-phone" aria-hidden="true"><iframe src="https://prospect-previews-4vz.pages.dev/bobs-plumbing" title="Bob's Plumbing concept preview, phone view" loading="lazy" tabindex="-1"></iframe></div>
+        <div class="frame-phone" aria-hidden="true"><iframe src="https://prospect-previews-4vz.pages.dev/bobs-plumbing" sandbox="allow-scripts" title="Bob's Plumbing concept preview, phone view" loading="lazy" tabindex="-1"></iframe></div>
         <p class="frame-cap">The same standard, on a phone</p>
       </div>
     </div>
@@ -84,7 +84,7 @@
     </div>
   </div>
   <div class="wrap reveal">
-    <div class="frame-desktop" style="max-width:860px;margin:0 auto" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div><iframe src="https://prospect-previews-4vz.pages.dev/brads-heating-air" title="Brad's Heating and Air concept preview, desktop view" loading="lazy" tabindex="-1"></iframe></div>
+    <div class="frame-desktop" style="max-width:860px;margin:0 auto" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div><iframe src="https://prospect-previews-4vz.pages.dev/brads-heating-air" sandbox="allow-scripts" title="Brad's Heating and Air concept preview, desktop view" loading="lazy" tabindex="-1"></iframe></div>
     <p class="frame-cap">Everything included. Nothing rented. Your domain, your website, your content, registered in your name.</p>
   </div>
 </section>
@@ -196,14 +196,15 @@
   <div class="wrap reveal" style="margin-top:44px">
     <form class="project" id="project-form" action="https://formsubmit.co/chevisinteractive@gmail.com" method="POST">
       <input type="hidden" name="_template" value="table">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
       <input type="hidden" name="_subject" value="New project inquiry — Chevis Interactive website">
       <div class="row">
-        <div><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
-        <div><label for="f-business">Business name</label><input id="f-business" name="business" type="text" autocomplete="organization" required></div>
+        <div><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required maxlength="100"></div>
+        <div><label for="f-business">Business name</label><input id="f-business" name="business" type="text" autocomplete="organization" required maxlength="150"></div>
       </div>
       <div class="row">
-        <div><label for="f-email">Email address</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-        <div><label for="f-website">Current website (optional)</label><input id="f-website" name="website" type="url" inputmode="url" placeholder="https://"></div>
+        <div><label for="f-email">Email address</label><input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200"></div>
+        <div><label for="f-website">Current website (optional)</label><input id="f-website" name="website" type="url" inputmode="url" placeholder="https://" maxlength="300"></div>
       </div>
       <div><label for="f-need">What do you need?</label>
         <select id="f-need" name="need" required>
@@ -213,7 +214,7 @@
           <option value="AI setup">AI Setup add-on</option>
           <option value="Not sure yet">Not sure yet</option>
         </select></div>
-      <div><label for="f-msg">Anything else? (optional)</label><textarea id="f-msg" name="message" placeholder="A few details about your business and what you are hoping for…"></textarea></div>
+      <div><label for="f-msg">Anything else? (optional)</label><textarea id="f-msg" name="message" maxlength="3000" placeholder="A few details about your business and what you are hoping for…"></textarea></div>
       <button class="btn btn-primary" type="submit" style="width:100%">Send Project Inquiry</button>
       <p class="form-note">Prefer email? Write to us at <a href="mailto:chevisinteractive@gmail.com" style="color:var(--cyan)">chevisinteractive@gmail.com</a>. No spam, no list, no obligation.</p>
     </form>

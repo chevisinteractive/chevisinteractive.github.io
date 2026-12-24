@@ -299,6 +299,7 @@
         _subject: "AI assistant inquiry from " + name,
         _template: "table",
         _captcha: "false",
+        _honey: "",
       };
 
       function mailtoFallback() {
