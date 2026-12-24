@@ -1,28 +1,24 @@
-/* Chevis services style, Apple language, for prospect homepage previews.
-   Palette matches the live Chevis site: white and #f5f5f7 surfaces,
-   #1d1d1f primary text, #6e6e73 secondary, hairline borders, one blue
-   accent #0066cc. Gold is used for star ratings only. */
+/* Prospect preview style. Flat color, square-ish corners, no ambient
+   gradient orbs or blurred nav (anti-cringe pass Dec 24 2026).
+   Per-business themes below keep their own palettes. */
 :root{
-  --text:#1d1d1f; --secondary:#6e6e73; --faint:#6e6e73;
-  --link:#0066cc; --button:#0071e3;
-  --bg:#ffffff; --bg-alt:#f5f5f7; --hairline:#d2d2d7;
-  --green:#0a7d33; --gold:#b7791f;
-  --radius:28px;
+  --text:#17211c; --secondary:#4c5a52; --faint:#5d6d63;
+  --link:#0d5c40; --button:#0d3b2a;
+  --bg:#fbfaf6; --bg-alt:#edf1ec; --hairline:#c8d2c7;
+  --green:#0d5c40; --gold:#8a6d1f;
+  --radius:10px;
   --ease:cubic-bezier(.22,1,.36,1);
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--text);font-family:"Avenir Next",Avenir,"Segoe UI",Candara,"Helvetica Neue",Arial,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
 ::selection{background:rgba(0,102,204,.16);color:var(--text)}
 a{color:var(--link);text-decoration:none}
 a:hover{text-decoration:underline}
 a:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:4px}
 img{max-width:100%}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-.ambient{position:fixed;inset:0;z-index:-2;background:
-  radial-gradient(900px 520px at 85% -10%, rgba(245,245,247,.9), transparent 60%),
-  radial-gradient(820px 500px at 8% 12%, rgba(245,245,247,.9), transparent 60%),
-  linear-gradient(180deg,#fbfbfd 0%,#ffffff 55%,#ffffff 100%)}
+.ambient{display:none}
 
 /* preview banner: this is a mockup, not the business's live site */
 .previewbar{position:relative;z-index:60;background:var(--bg-alt);border-bottom:1px solid var(--hairline);font-size:13.5px;color:var(--secondary);text-align:center;padding:10px 16px;line-height:1.5}
@@ -30,7 +26,7 @@ img{max-width:100%}
 .previewbar a{color:var(--link);text-decoration:underline}
 
 /* nav */
-nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(255,255,255,.82);border-bottom:1px solid var(--hairline)}
+nav{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:2px solid var(--button)}
 .navin{display:flex;align-items:center;gap:13px;min-height:64px}
 .brand{font-size:18px;line-height:1.15;font-weight:700;color:var(--text);white-space:nowrap}
 .brand:hover{text-decoration:none}
@@ -45,12 +41,12 @@ nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop
 @media (max-width:560px){.navcta .phone{display:none}}
 
 /* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 26px;border-radius:980px;font-weight:500;font-size:15px;min-height:52px;transition:background .25s var(--ease),transform .25s var(--ease),border-color .25s var(--ease),box-shadow .25s var(--ease);text-align:center;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 26px;border-radius:6px;font-weight:600;font-size:15px;min-height:52px;transition:background .25s var(--ease),transform .25s var(--ease),border-color .25s var(--ease),box-shadow .25s var(--ease);text-align:center;white-space:nowrap}
 .btn:hover{text-decoration:none}
-.btn.grad{background:var(--button);color:#fff;box-shadow:0 10px 30px rgba(0,113,227,.22)}
-.btn.grad:hover{transform:translateY(-2px);box-shadow:0 16px 38px rgba(0,113,227,.28)}
+.btn.grad{background:var(--button);color:#fff}
+.btn.grad:hover{background:#14503a}
 .btn.ghost{border:1px solid var(--hairline);color:var(--link);background:transparent}
-.btn.ghost:hover{transform:translateY(-2px);border-color:var(--link)}
+.btn.ghost:hover{border-color:var(--link)}
 
 /* hero */
 .hero{padding:88px 0 40px;text-align:center}
@@ -240,11 +236,11 @@ body.siding .herocard .lede{margin-left:auto;margin-right:auto}
 .contactband .bandimg{height:200px;border-radius:16px;margin-bottom:22px}
 
 /* Brad's: emergency band, distinct from the catalog */
-.emergency{margin:56px auto 0;max-width:960px;border-radius:24px;background:#0066cc;color:#fff;padding:44px 36px;text-align:center}
+.emergency{margin:56px auto 0;max-width:960px;border-radius:8px;background:var(--button);color:#fff;padding:44px 36px;text-align:center}
 .emergency h2{color:#fff;margin-top:0}
 .emergency p{color:rgba(255,255,255,.88);font-size:16.5px;max-width:560px;margin:14px auto 0;line-height:1.6}
 .emergency .cta{margin-top:28px}
-.emergency .btn.grad{background:#fff;color:#0066cc;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.emergency .btn.grad{background:#fff;color:var(--button)}
 .emergency .btn.grad:hover{box-shadow:0 16px 38px rgba(0,0,0,.24)}
 /* Brad's agreements and warranties: their own block */
 .agree{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:48px;text-align:left}
@@ -280,10 +276,7 @@ body.brads .servicelist .item h3{font-size:20px}
 
 /* Hutter: warm ivory and navy with subtle gold */
 body.hutter{background:#fdfcf9}
-body.hutter .ambient{background:
-  radial-gradient(900px 520px at 85% -10%, rgba(250,247,240,.9), transparent 60%),
-  radial-gradient(820px 500px at 8% 12%, rgba(250,247,240,.9), transparent 60%),
-  linear-gradient(180deg,#fdfcf9 0%,#ffffff 55%,#ffffff 100%)}
+body.hutter .ambient{background:#fdfcf9}
 body.hutter section.ivory{background:#faf7f0}
 body.hutter .goldrule{height:2px;width:56px;background:#b7791f;margin:22px auto 0}
 body.hutter .trust .t{background:#faf7f0}
