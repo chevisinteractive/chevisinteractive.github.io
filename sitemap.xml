@@ -7,4 +7,6 @@
   <url><loc>https://chevisinteractive.github.io/portfolio.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://chevisinteractive.github.io/about.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://chevisinteractive.github.io/games.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://chevisinteractive.github.io/site-privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://chevisinteractive.github.io/terms.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>

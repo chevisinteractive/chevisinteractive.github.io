@@ -67,7 +67,7 @@
   var headText = el("div", "front-desk-headtext");
   headText.appendChild(el("h2", null, "Chevis AI assistant"));
   headText.appendChild(
-    el("p", null, "An AI assistant. It answers from our site, and takes your details for anything else.")
+    el("p", null, "An AI assistant. Questions are sent to Google Gemini to generate replies. It answers from our site, and takes your details for anything else.")
   );
   var closeBtn = el("button", "front-desk-close", "×");
   closeBtn.type = "button";
@@ -235,7 +235,7 @@
 
     var intro = el("p", "front-desk-status");
     intro.innerHTML =
-      "<strong>Leave your details.</strong> This goes straight to the studio inbox and the studio replies by email within one business day.";
+      "<strong>Leave your details.</strong> This goes straight to the studio inbox, is used only to reply to you, and the studio replies by email within one business day. See the <a href=\"site-privacy.html\">privacy policy</a>.";
     form.appendChild(intro);
 
     function field(labelText, control) {
